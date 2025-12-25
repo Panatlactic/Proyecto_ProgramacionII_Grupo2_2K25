@@ -1,0 +1,26 @@
+# === JAVA Y COMPILACIÓN ===
+# Ignorar los archivos binarios compilados (se generan al correr el programa)
+*.class
+bin/
+out/
+*.jar
+# EXCEPCIÓN: No ignorar la carpeta lib donde está el conector sqlite-jdbc
+!lib/*.jar
+
+# === BASE DE DATOS (CRÍTICO) ===
+# Ignorar la base de datos local para que cada uno tenga la suya
+*.db
+*.db-journal
+asistencia_estudiantes.db
+
+# === IDE (VISUAL STUDIO CODE) ===
+# Ignorar configuraciones personales de VS Code
+.vscode/
+.settings/
+.classpath
+.project
+
+# === SISTEMA OPERATIVO ===
+# Archivos basura de Windows y Mac
+Thumbs.db
+.DS_Store
